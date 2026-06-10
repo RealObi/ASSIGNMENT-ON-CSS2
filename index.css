@@ -1,0 +1,138 @@
+.one{
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img{
+    height: 200px;
+    width: 300px;
+}
+
+#lorem{
+    color: navy;
+ size: 30px;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.b1{
+    background-color: red;
+    color: white;
+    height: 40px;
+    width: 120px;
+    border-radius: 10px;
+    border: none;
+    margin-left: 50px;
+    margin-bottom: 70px;
+}
+
+
+.two{
+    color: navy;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img{
+    height: 200px;
+    width: 300px;
+}
+
+.lorem2{
+    color: green;
+ size: 30px;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#b2{
+    background-color: navy;
+    color: white;
+    height: 40px;
+    width: 120px;
+    border-radius: 10px;
+    border: none;
+    margin-left: 50px;
+    margin-bottom: 70px;
+}
+
+
+.three{
+    color: green;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img{
+    height: 200px;
+    width: 300px;
+}
+
+#lorem3{
+    color: orangered;
+ size: 30px;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.b3{
+    background-color: green;
+    color: white;
+    height: 40px;
+    width: 120px;
+    border-radius: 10px;
+    border: none;
+    margin-left: 50px;
+    margin-bottom: 70px;
+}
+
+
+#four{
+    color: skyblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img{
+    height: 200px;
+    width: 300px;
+}
+
+.lorem4{
+    color: blue;
+ size: 30px;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.b4{
+    background-color: skyblue;
+    color: white;
+    height: 40px;
+    width: 120px;
+    border-radius: 10px;
+    border: none;
+    margin-left: 50px;
+    margin-bottom: 70px;
+}
+
+
+#five{
+    color: blueviolet;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img{
+    height: 200px;
+    width: 300px;
+}
+
+#lorem5{
+    color: yellowgreen;
+ size: 30px;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#b5{
+    background-color: blueviolet;
+    color: white;
+    height: 40px;
+    width: 120px;
+    border-radius: 10px;
+    border: none;
+    margin-left: 50px;
+    margin-bottom: 70px;
+}
